@@ -2,8 +2,8 @@ class Mini < Formula
   desc "Keyboard launcher for macOS"
   homepage "https://github.com/kaiole/mini"
   url "https://github.com/kaiole/mini.git",
-      tag:      "v0.1.0",
-      revision: "54a39cb8923377e343088bd93ee12e51094386e5"
+      tag:      "v0.2.0",
+      revision: "2894a3347fe7fd4964d256bf56aac010aa14e1e6"
   license "MIT"
 
   depends_on macos: :tahoe
